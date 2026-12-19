@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<!-- 判定：製作者＝MUSE；網頁＝A 個人品牌（主角蔡瑞穠本人，沒有報名場次） -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蔡瑞穠｜台南命名專家・道家陰陽五術研究院</title>
+<meta name="description" content="蔡瑞穠大師，台南命名專家，超過 30 年命理實戰經驗、論命數十萬人次。新生兒命名、改名、企業命名，融合八字、紫微斗數、節氣、筆劃數、梅花易數、五行格局、生肖、九宮十神，滿意保證無限續取，終身免費一對一諮詢。">
+<style>
+:root{
+  --ink:#1d2440; --ink2:#2a3358; --gold:#c9a24b; --gold2:#e6c87a;
+  --paper:#faf6ec; --paper2:#f3ecdb; --muted:#5b6079; --line:#e2d8bf;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;
+  background:var(--paper); color:var(--ink);
+  font-size:22px; line-height:1.75;
+  word-break:keep-all; line-break:strict; overflow-wrap:break-word;
+  overflow-x:clip;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.nw{white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{padding:88px 0}
+.kicker{font-size:20px;letter-spacing:.35em;color:var(--gold);font-weight:700;margin-bottom:14px}
+h2.sec{font-size:44px;line-height:1.35;font-weight:900;margin-bottom:18px}
+.lede{font-size:23px;color:var(--muted);max-width:860px}
+.rise{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rise.on{opacity:1;transform:none}
+
+/* 導覽 */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(20,26,48,.92);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:26px;height:64px}
+nav .brand{font-weight:900;font-size:22px;letter-spacing:.12em;text-decoration:none;color:#fff;white-space:nowrap}
+nav .brand span{color:var(--gold2)}
+nav .links{margin-left:auto;display:flex;gap:22px}
+nav .links a{color:#dfe3f2;text-decoration:none;font-size:20px;white-space:nowrap}
+nav .links a:hover{color:var(--gold2)}
+@media(max-width:900px){nav .links{display:none}}
+@media(max-width:640px){body{word-break:normal}}
+
+/* 段落導覽小圓點 */
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:12px}
+.dots a{width:12px;height:12px;border-radius:50%;background:rgba(29,36,64,.25);border:2px solid rgba(255,255,255,.7);display:block}
+.dots a.act{background:var(--gold)}
+@media(max-width:900px){.dots{display:none}}
+
+/* 開場 */
+.hero{background:radial-gradient(1100px 620px at 82% -10%,#39457a 0%,var(--ink) 55%,#141a30 100%);color:#fff;padding:150px 0 96px;position:relative;overflow:hidden}
+.hero .stars{position:absolute;inset:0;opacity:.55;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+.hero .tag{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:6px 20px;font-size:20px;letter-spacing:.18em;margin-bottom:26px}
+.hero h1{font-size:84px;line-height:1.15;font-weight:900;letter-spacing:.04em}
+.hero h1 .en{display:block;font-size:26px;letter-spacing:.42em;color:var(--gold2);font-weight:700;margin-top:14px}
+.hero .sub{font-size:27px;line-height:1.6;margin:28px 0 8px;color:#eef0fa}
+.hero .quote{font-size:23px;color:#c6cbe4;border-left:4px solid var(--gold);padding-left:18px;margin:26px 0 34px}
+.hero .cta{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:14px 32px;font-size:21px;font-weight:800;transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a05;box-shadow:0 12px 28px rgba(201,162,75,.35)}
+.btn-line{border:2px solid rgba(255,255,255,.55);color:#fff}
+.hero-photo{position:relative}
+.hero-photo .frame{border-radius:26px;overflow:hidden;border:3px solid rgba(230,200,122,.65);box-shadow:0 30px 70px rgba(0,0,0,.45);aspect-ratio:4/4.4;background:#8b8f9c}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hero-photo figcaption{margin-top:14px;font-size:20px;color:#c6cbe4;text-align:center}
+.orbit{position:absolute;right:-70px;top:-70px;width:340px;height:340px;border:1px dashed rgba(230,200,122,.5);border-radius:50%;animation:spin 46s linear infinite;pointer-events:none}
+.orbit::after{content:"";position:absolute;top:-7px;left:50%;width:14px;height:14px;border-radius:50%;background:var(--gold2);box-shadow:0 0 18px var(--gold2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero h1{font-size:60px}.hero{padding-top:120px}}
+
+/* 跑馬燈 */
+.marquee{background:var(--ink2);color:var(--gold2);overflow:hidden;padding:14px 0;border-top:1px solid rgba(230,200,122,.35);border-bottom:1px solid rgba(230,200,122,.35)}
+.marquee .track{display:flex;gap:64px;white-space:nowrap;width:max-content;animation:scroll 34s linear infinite;font-size:21px;letter-spacing:.14em}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* 重點數字 */
+.nums{background:var(--paper)}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 24px;text-align:center;box-shadow:0 10px 30px rgba(29,36,64,.06)}
+.num .v{font-size:52px;font-weight:900;color:var(--ink);line-height:1.15}
+.num .v small{font-size:26px;color:var(--gold);font-weight:800}
+.num .l{font-size:20px;color:var(--muted);margin-top:8px}
+@media(max-width:900px){.num-grid{grid-template-columns:1fr}}
+
+/* 卡片通用 */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:36px 34px;box-shadow:0 12px 34px rgba(29,36,64,.07);transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(29,36,64,.13)}
+.card h3{font-size:29px;font-weight:900;margin-bottom:14px;line-height:1.4}
+.card p{font-size:21px;color:#3c4260}
+.card .ph{border-radius:16px;overflow:hidden;margin-bottom:22px;aspect-ratio:4/3;background:var(--paper2)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .ph.tall{aspect-ratio:3/3.4}
+.chip{display:inline-block;background:var(--paper2);border:1px solid var(--line);color:var(--ink2);border-radius:999px;padding:4px 16px;font-size:20px;margin:0 8px 10px 0}
+@media(max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+
+/* 學經歷時間軸 */
+.tl{margin-top:48px;border-left:3px solid var(--line);padding-left:36px;display:grid;gap:34px}
+.tl .item{position:relative}
+.tl .item::before{content:"";position:absolute;left:-47px;top:10px;width:19px;height:19px;border-radius:50%;background:var(--gold);border:4px solid var(--paper)}
+.tl .yr{font-size:21px;font-weight:900;color:var(--gold);letter-spacing:.1em}
+.tl h3{font-size:27px;font-weight:900;margin:4px 0 6px}
+.tl p{font-size:21px;color:#3c4260;max-width:820px}
+
+/* 深色區 */
+.dark{background:linear-gradient(180deg,#1a2142,#141a30);color:#fff}
+.dark .lede{color:#c6cbe4}
+.dark .card{background:#fff;color:var(--ink)}
+.dark .card h3{color:var(--ink)}
+.dark .card p{color:#3c4260}
+.dark .card .price{font-size:40px;font-weight:900;color:var(--ink)}
+.dark .card .price small{font-size:21px;color:var(--gold);font-weight:800}
+
+/* 媒體牆 */
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px;align-items:start}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 12px 34px rgba(29,36,64,.07);text-decoration:none;display:block;transition:transform .3s ease}
+.mcard:hover{transform:translateY(-6px)}
+.mcard .ph{aspect-ratio:16/9.5;background:linear-gradient(135deg,var(--ink2),var(--ink));display:flex;align-items:center;justify-content:center;color:var(--gold2);font-size:30px;font-weight:900;letter-spacing:.2em;text-align:center;padding:20px}
+.mcard .ph img{width:100%;height:100%;object-fit:cover}
+.mcard .bd{padding:26px 28px 30px}
+.mcard .src{font-size:20px;color:var(--gold);font-weight:800;letter-spacing:.12em}
+.mcard h3{font-size:25px;font-weight:900;line-height:1.45;margin:8px 0 10px;color:var(--ink)}
+.mcard p{font-size:20px;color:var(--muted)}
+@media(max-width:900px){.media-grid{grid-template-columns:1fr}}
+
+/* 聯絡 */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:44px;align-items:start}
+.info{list-style:none;display:grid;gap:18px;font-size:22px}
+.info li{display:flex;gap:16px}
+.info .k{font-weight:900;color:var(--gold);white-space:nowrap;min-width:104px}
+.info a{text-decoration:none;border-bottom:2px solid var(--gold2)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+/* 頁尾 */
+footer{background:#10152a;color:#c6cbe4;padding:64px 0 54px;text-align:center}
+footer .fl{font-size:21px;line-height:2.05}
+footer a{color:var(--gold2);text-decoration:none;border-bottom:1px solid rgba(230,200,122,.5)}
+.totop{position:fixed;right:22px;bottom:22px;z-index:50;width:54px;height:54px;border-radius:50%;background:var(--gold);color:#241a05;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .3s ease}
+.totop.show{opacity:1;pointer-events:auto}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">蔡瑞穠 <span>命名專家</span></a>
+    <div class="links">
+      <a href="#numbers">重點數字</a>
+      <a href="#career">學經歷</a>
+      <a href="#expertise">專長</a>
+      <a href="#story">命名之道</a>
+      <a href="#charity">公益足跡</a>
+      <a href="#media">媒體報導</a>
+      <a href="#contact">聯絡</a>
+    </div>
+  </div>
+</nav>
+
+<div class="dots" aria-hidden="true">
+  <a href="#top" data-s="top"></a><a href="#numbers" data-s="numbers"></a><a href="#career" data-s="career"></a>
+  <a href="#expertise" data-s="expertise"></a><a href="#story" data-s="story"></a><a href="#charity" data-s="charity"></a>
+  <a href="#media" data-s="media"></a><a href="#contact" data-s="contact"></a>
+</div>
+
+<header class="hero" id="top">
+  <canvas class="stars" id="stars"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag rise">台南命名專家・道家陰陽五術研究院</span>
+      <h1 class="rise">蔡瑞穠<span class="en">TSAI JUI-NUNG</span></h1>
+      <p class="sub rise">名字影響一生際遇榮華，不僅要<span class="nw">好聽</span>，還要能<span class="nw">啟發天賦</span>。</p>
+      <p class="quote rise">先天命分析精確，才能運用名字彌補。命名由精通命理堪輿的蔡瑞穠大師<span class="nw">親自作業</span>，融合全球各家學派透徹分析，為新生兒造出專屬父母所期待的<span class="nw">優生寶貝</span>，讓寶貝贏在起跑點。</p>
+      <div class="cta rise">
+        <a class="btn btn-gold" href="#contact">預約命名諮詢</a>
+        <a class="btn btn-line" href="https://www.babyname.com.tw/" target="_blank" rel="noopener">官方網站</a>
+      </div>
+    </div>
+    <figure class="hero-photo rise">
+      <div class="orbit"></div>
+      <div class="frame"><img src="images/portrait.webp" alt="蔡瑞穠教授本人正式照" width="800" height="800"></div>
+      <figcaption>蔡瑞穠教授・道家陰陽五術研究院（照片：官方網站）</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="marquee" data-no-nw aria-hidden="true">
+  <div class="track" id="track">
+    <span>新生兒命名</span><span>改名造運</span><span>企業命名</span><span>八字批命</span><span>紫微斗數</span><span>陽宅風水</span><span>合婚擇日</span><span>測字占卜</span><span>滿意保證無限續取</span><span>終身免費一對一諮詢</span>
+  </div>
+</div>
+
+<section class="nums" id="numbers">
+  <div class="wrap">
+    <p class="kicker rise">KEY NUMBERS</p>
+    <h2 class="sec rise">三十年實戰，數十萬人次的託付</h2>
+    <p class="lede rise">蔡瑞穠大師超過 <span class="nw">30 年</span>命理實戰經驗，論命人數高達<span class="nw">數十萬人次</span>，經歷各種特殊案例，是世界少數精通姓名學、並致力推廣教育的命理專家。</p>
+    <div class="num-grid">
+      <div class="num rise"><div class="v">30<small> 年＋</small></div><div class="l">命理實戰經驗</div></div>
+      <div class="num rise"><div class="v">數十萬<small> 人次</small></div><div class="l">論命服務人次</div></div>
+      <div class="num rise"><div class="v">逾百年</div><div class="l">道家五術傳承</div></div>
+      <div class="num rise"><div class="v">萬人<small> 以上</small></div><div class="l">研究院學員</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="career" style="background:var(--paper2)">
+  <div class="wrap">
+    <p class="kicker rise">CAREER</p>
+    <h2 class="sec rise">學經歷：五術傳承，顧問與講師</h2>
+    <p class="lede rise">命名團隊由道家五術研究院菁英成員組成，五術傳承逾百年，傳承弟子遍佈兩岸；蔡瑞穠教授親自帶領團隊，以「唯一合法公司登記」的專業堅持，服務每一個家庭與企業。</p>
+    <div class="tl">
+      <div class="item rise">
+        <div class="yr">道家陰陽五術研究院</div>
+        <h3>研究院主持人・命名團隊帶領者</h3>
+        <p>從傳統<span class="nw">八字</span>、<span class="nw">占卜</span>、<span class="nw">擇日</span>、<span class="nw">易經</span>、<span class="nw">紫微斗數</span>、地理風水、道家科儀乃至流行星座皆研究甚精；開院以來秉持先賢教導，以專業研究、公開不隱、坦承不欺、滿意保證的服務，幫助民眾疑難指引、化解諸難。</p>
+      </div>
+      <div class="item rise">
+        <div class="yr">企業與候選人顧問</div>
+        <h3>地方與中央候選人總部顧問・上市櫃公司風水顧問</h3>
+        <p>曾兼任地方與中央候選人總部顧問、企業制度顧問、多家上市櫃公司地理風水顧問，結合五術專業與企業實務經驗，協助企業公司取名、<span class="nw">財位風水佈置</span>與市場風險預測。</p>
+      </div>
+      <div class="item rise">
+        <div class="yr">壽險營業處講師</div>
+        <h3>新光、南山、統一、三商人壽等營業處講師</h3>
+        <p>受邀至各大壽險營業處演講授課，倡導正確命理與風水觀念，把深奧的五術學理講得直白易懂，陪伴許多家庭與業務團隊看懂自己的天賦與流年。</p>
+      </div>
+      <div class="item rise">
+        <div class="yr"><span class="nw">2025–2026 年度</span></div>
+        <h3>國際獅子會 <span class="nw">300E-1 區</span>年會籌備委員會主席</h3>
+        <p>隸屬台南市南都獅子會，擔任 <span class="nw">300E-1 區</span><span class="nw">2025–2026 年度</span>年會籌備委員會主席，主持第 <span class="nw">48 屆</span>年會籌備，規劃紅毯星光大道，讓與會幹部以巨星姿態進場。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <p class="kicker rise">EXPERTISE</p>
+    <h2 class="sec rise">專長：世界僅有，姓名學符合各門派論述</h2>
+    <p class="lede rise">所命名內容不僅符合各種各派姓名學，更結合科學大數據統計及音律韻聲學，讓新生寶貝擁有最完善、全方位的專業好名。相信專業學術和有信任的口碑，勝過虛華的明星廣告。</p>
+    <div style="margin-top:36px" class="rise">
+      <span class="chip">八字</span><span class="chip">紫微斗數</span><span class="chip">節氣</span><span class="chip">筆劃數</span><span class="chip">梅花易數</span><span class="chip">五行格局</span><span class="chip">生肖</span><span class="chip">九宮十神</span><span class="chip">大數據統計</span><span class="chip">音律韻聲學</span>
+    </div>
+    <div class="grid3">
+      <article class="card rise">
+        <div class="ph"><img src="images/baby-hand.webp" alt="新生兒命名：父母的手握著寶寶的小手" width="1000" height="475" loading="lazy"></div>
+        <h3>新生兒命名</h3>
+        <p>依照新生寶寶的先天八字<span class="nw">命格，</span>融合正宗全世界的姓名學派，為寶貝量身訂造十組最佳、最合適的名字；好名也要好聽、好記、好唸，並且具備獨特性，杜絕壞諧音和綽號。適用繁體、簡體、英文、日文。</p>
+      </article>
+      <article class="card rise">
+        <div class="ph"><img src="images/consult.webp" alt="蔡瑞穠大師親自為家長解說命盤" width="800" height="600" loading="lazy"></div>
+        <h3>大師親批・一對一解說</h3>
+        <p>精細批算紫微斗數、八字資訊、節氣、小兒關煞、八字秤骨；可加選大師親自手寫的命盤解析，精準為寶寶的天賦、個性、才華、一生運勢指引吉凶，並提供終身免費一對一諮詢。</p>
+      </article>
+      <article class="card rise">
+        <div class="ph"><img src="images/goodname.webp" alt="取好名造好運：生辰八字、紫微斗數、二十四節氣、筆劃數、梅花易數、五行格局、十二生肖、九宮十神" width="800" height="600" loading="lazy"></div>
+        <h3>改名造運・企業命名</h3>
+        <p>改名依據生辰八字與紫微<span class="nw">命盤，</span>精確研究喜用五行，搭配流年大運找出最合適的喜用字；企業與公司命名同樣以命盤與五行格局為本，累積命名改名達數萬筆，成就無數成功案例。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="story">
+  <div class="wrap">
+    <p class="kicker rise">THE WAY OF NAMING</p>
+    <h2 class="sec rise">命名之道：名字，是爸媽送給寶貝的第一份禮物</h2>
+    <p class="lede rise">命名團隊作業約 <span class="nw">2 天</span>寄出紙本，特急件 <span class="nw">3–12 小時</span>收到電子檔；收到後若沒有如預期滿意，可配合家族長輩想法討論調整，無條件免費續取，直到挑選到滿意的名字——世界唯一無條件命名滿意保證。</p>
+    <div class="grid2">
+      <article class="card rise">
+        <h3>新生兒命名方案一</h3>
+        <p class="price">$3,600 <small>不含批論</small></p>
+        <p style="margin-top:14px">十組最佳名字量身訂造，滿意保證無限續取；命名內容包含節氣喜用、生肖喜用、筆劃喜用，專業完整。</p>
+      </article>
+      <article class="card rise">
+        <h3>新生兒命名方案二</h3>
+        <p class="price">$6,000 <small>含批論</small></p>
+        <p style="margin-top:14px">加選大師親批命盤解析：八字命盤、紫微命盤、小兒關煞、八字秤骨兩數分析，完整論命，指引天賦與一生運勢。</p>
+      </article>
+    </div>
+    <div class="grid2">
+      <article class="card rise">
+        <div class="ph tall"><img src="images/chart.webp" alt="蔡瑞穠大師親批命盤範例：八字資訊、節氣、三垣、小兒關煞、八字秤骨與手寫解析" width="616" height="900" loading="lazy"></div>
+        <h3>親批命盤，字字用心</h3>
+        <p>從八字資訊、節氣、三垣、小兒關煞到八字秤骨，大師親自手寫解析每一位寶貝的命盤，把天賦、個性與運勢一一寫給爸媽看。</p>
+      </article>
+      <article class="card rise">
+        <div class="ph"><img src="images/name-blocks.webp" alt="木質字母積木拼出 NAME" width="800" height="800" loading="lazy"></div>
+        <h3>一次取名，終身服務</h3>
+        <p>命名完成後可預約線上或現場一對一解說；日後教養生活中流年有任何問題，都能來電線上或約時間到現場諮詢解惑。一次取名，終身服務，滿意保證。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="charity">
+  <div class="wrap">
+    <p class="kicker rise">PUBLIC WELFARE</p>
+    <h2 class="sec rise">公益足跡：取之社會，用之社會</h2>
+    <p class="lede rise">熱心投入社會公益團體，親身以法佈施、財布施、無畏施，正向積極能量，引導社會大眾走向正軌。</p>
+    <div class="grid3">
+      <article class="card rise">
+        <h3>獅子會年會籌委會主席</h3>
+        <p>國際獅子會 <span class="nw">300E-1 區</span><span class="nw">2025–2026 年度</span>第 <span class="nw">48 屆</span>年會，於大臺南會展中心盛大舉行，吸引超過 <span class="nw">3,500 人</span>共襄盛舉；蔡瑞穠擔任年會籌備委員會主席，共同主持剪綵儀式。</p>
+      </article>
+      <article class="card rise">
+        <h3>捐贈 9 部社會服務車</h3>
+        <p>年會辦理 <span class="nw">9 部</span>愛心服務車捐贈儀式，受贈單位涵蓋社福團體、各級學校、消防單位及動保組織，包括食物運載車、社區服務車、交通車、災情勘查車及動物救援專車。</p>
+      </article>
+      <article class="card rise">
+        <h3>法佈施・財布施・無畏施</h3>
+        <p>結合五術專業與企業實務經驗之餘，熱心投入社會公益團體，親身以法佈施、財布施、無畏施回饋社會，倡導正確命理與風水觀念。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="media" style="background:var(--paper2)">
+  <div class="wrap">
+    <p class="kicker rise">MEDIA</p>
+    <h2 class="sec rise">媒體報導</h2>
+    <p class="lede rise">深受在地人好評的台南新生兒嬰兒命名老師推薦人選，媒體與家長分享一致肯定：取名、批命內容實際，解說直白易懂。</p>
+    <div class="media-grid">
+      <a class="mcard rise" href="https://money.udn.com/money/story/124067/9384726" target="_blank" rel="noopener">
+        <div class="ph">經濟日報</div>
+        <div class="bd">
+          <div class="src">經濟日報・本地店商焦點</div>
+          <h3>台南新生兒嬰兒命名老師推薦，企業公司取名、風水佈置堪輿招好運</h3>
+          <p>蔡瑞穠大師以承襲百年的命理五術學派為基礎，提供嬰兒命名、企業公司取名、風水佈置地理堪輿等命理服務。</p>
+        </div>
+      </a>
+      <a class="mcard rise" href="https://news.m.pchome.com.tw/living/greatnews/20260411/index-77590759936104209009.html" target="_blank" rel="noopener">
+        <div class="ph">PChome 新聞</div>
+        <div class="bd">
+          <div class="src">PChome 新聞・大成報</div>
+          <h3>獅子會 300E-1 區年會府城盛大登場，捐贈 9 部社服車回饋社會</h3>
+          <p>年會籌備委員會主席蔡瑞穠與總監黃裕洲等貴賓共同主持剪綵，晚宴「獅子之夜」席開 360 桌。</p>
+        </div>
+      </a>
+      <a class="mcard rise" href="https://nanushare.com.tw/article/277" target="_blank" rel="noopener">
+        <div class="ph">命名解析</div>
+        <div class="bd">
+          <div class="src">南區分享・專文解析</div>
+          <h3>台南命名推薦：新生兒取名、改名怎麼選？蔡瑞穠老師完整解析</h3>
+          <p>命名若只看筆劃，往往導致名字大量重複；真正專業的命名，要同時評估文字學、字音與命盤整體。</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker rise">CONTACT</p>
+    <h2 class="sec rise">聯絡與連結</h2>
+    <p class="lede rise">名字影響一生際遇榮華。為寶貝、為自己、為企業，選一個能啟發天賦的好名字。</p>
+    <div class="contact-grid">
+      <article class="card rise">
+        <ul class="info">
+          <li><span class="k">研究院</span><span>道家陰陽五術研究院・命名專家</span></li>
+          <li><span class="k">地址</span><span>台南市北區<span class="nw">北成路 138 號</span></span></li>
+          <li><span class="k">電話</span><span><a href="tel:+886933334570"><span class="nw">0933-334-570</span></a>／<a href="tel:+88662825000"><span class="nw">06-282-5000</span></a></span></li>
+          <li><span class="k">營業時間</span><span>每日 <span class="nw">09:00–18:00</span></span></li>
+          <li><span class="k">LINE</span><span><a href="https://line.me/ti/p/@golife3289" target="_blank" rel="noopener">@golife3289</a></span></li>
+          <li><span class="k">Facebook</span><span><a href="https://www.facebook.com/profile.php?id=61571867451419" target="_blank" rel="noopener">命名專家粉絲專頁</a></span></li>
+          <li><span class="k">官方網站</span><span><a href="https://www.babyname.com.tw/" target="_blank" rel="noopener">www.babyname.com.tw</a></span></li>
+        </ul>
+      </article>
+      <article class="card rise">
+        <div class="ph"><img src="images/letters.webp" alt="鉛筆在字母海中圈選名字" width="800" height="800" loading="lazy"></div>
+        <h3>許你一個好名字，盼你好命一輩子</h3>
+        <p>只需國曆出生年月日時、性別，父母的姓名及不喜用字，註明父母的期待和希望，就可交由命名團隊為寶貝用心且專業地取出好名。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fl">本網頁由 Muse AI 製作</p>
+    <p class="fl">出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
+    <p class="fl">友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+    <p class="fl"><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+  </div>
+</footer>
+
+<a class="totop" href="#top" id="totop" aria-label="回到頂部">↑</a>
+
+<script>
+// 跑馬燈複製一份達成無縫捲動
+(function(){var t=document.getElementById('track');t.innerHTML+=t.innerHTML;})();
+
+// 星空
+(function(){
+  var c=document.getElementById('stars'),x=c.getContext('2d'),W,H,pts=[];
+  function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;
+    pts=[];for(var i=0;i<130;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,p:Math.random()*6.28});}
+  size();addEventListener('resize',size);
+  (function loop(t){x.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){var s=pts[i],a=.35+.65*Math.abs(Math.sin(t/1400+s.p));
+      x.beginPath();x.arc(s.x,s.y,s.r,0,6.29);x.fillStyle='rgba(230,200,122,'+a+')';x.fill();}
+    requestAnimationFrame(loop);})(0);
+})();
+
+// 捲動淡入＋錨點直達修復
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.rise').forEach(function(el){io.observe(el);});
+  function revealInView(){
+    document.querySelectorAll('.rise:not(.on)').forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top<innerHeight&&r.bottom>0)el.classList.add('on');
+    });
+  }
+  revealInView();
+  addEventListener('load',function(){setTimeout(revealInView,400);});
+  addEventListener('hashchange',function(){setTimeout(revealInView,650);setTimeout(revealInView,1300);});
+})();
+
+// 段落圓點＋回頂
+(function(){
+  var secs=['top','numbers','career','expertise','story','charity','media','contact'];
+  var dots=document.querySelectorAll('.dots a'),top=document.getElementById('totop');
+  addEventListener('scroll',function(){
+    var y=scrollY+innerHeight*.4,cur='top';
+    secs.forEach(function(id){var el=document.getElementById(id);if(el&&el.offsetTop<=y)cur=id;});
+    dots.forEach(function(d){d.classList.toggle('act',d.dataset.s===cur);});
+    top.classList.toggle('show',scrollY>700);
+  },{passive:true});
+})();
+
+</script>
+</body>
+</html>
